@@ -8,7 +8,7 @@
 This blog post describes the differences: https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75
 
 ## How did you learn React/Redux?
-I learned by cobbling together some online resources back in 2015. I've uploaded my notes here ([React notes](bot.land/share_with_others/React.pdf), [Redux notes](bot.land/share_with_others/Redux.pdf)), but please read my [[Notes Disclaimer|Notes disclaimer]] first.
+I learned by cobbling together some online resources back in 2015. I've uploaded my notes here ([React notes](http://bot.land/share_with_others/React.pdf), [Redux notes](http://bot.land/share_with_others/Redux.pdf)), but please read my [[Notes Disclaimer|Notes disclaimer]] first.
 
 ## How do I learn how to type faster?
 If you're using a QWERTY keyboard layout, here are some suggestions:

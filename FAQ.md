@@ -3,6 +3,7 @@
  - [How did you learn React/Redux?](#how-did-you-learn-reactredux)
  - [How do I learn how to type faster?](#how-do-i-learn-how-to-type-faster)
  - [What are Promises in JavaScript?](#what-are-promises-in-javascript)
+ - [What is code-splitting and why would you want it?](#what-is-code-splitting-and-why-would-you-want-it)
 
 ## What is the difference between let, var, and const? When should I use one over the other?
 This blog post describes the differences: https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75
@@ -38,3 +39,8 @@ requestInformation()
     .then((information) => console.log(`Thanks for telling me about ${information}!`))
     .catch((error) => console.error(`You didn't get me the information because ${error.message}`));
 ```
+
+## What is code-splitting and why would you want it?
+I'll explain this in the context of JavaScript. People typically write their JavaScript in many files, e.g. User.js, Account.js, Group.js. Eventually, with enough files, your browser will start to make hundreds of requests just to fetch the code for your application. Webpack addresses this by bundling all of your code by default into a single file: bundle.js. This allows your browser to make only a single request to get the code for your application. However, you may not __need__ all of that code at the beginning of your application. For example, maybe your site has a login page before taking you to the rest of the application. If you only needed to load a smaller bundle of files (e.g. "login.js"), then users would be able to use your site sooner, and if they never finish logging in, then they won't have downloaded unnecessary files for the rest of the application (which they would never see).
+
+Code-splitting is a happy medium between having a single large bundle and having hundreds of small files. You can combine your source files smartly into multiple bundles. As mentioned above, you may have login.js and rest_of_app.js, or you may have some other splitting that makes sense for your particular application. 
